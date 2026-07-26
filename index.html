@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pubesh Kumar K | DevOps & Cloud Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Pubesh Kumar K — Computer Science graduate building toward DevOps and Cloud Engineering, with experience in full-stack development, AWS, and AI-powered applications." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Pubesh Kumar K | DevOps & Cloud Engineering Portfolio" />
+<meta property="og:description" content="Computer Science graduate building toward DevOps and Cloud Engineering, with experience in full-stack development, AWS, and AI-powered applications." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="" /><!-- Add Open Graph image -->
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Pubesh Kumar K | DevOps & Cloud Engineering Portfolio" />
+<meta name="twitter:description" content="Computer Science graduate building toward DevOps and Cloud Engineering." />
+
+<link rel="canonical" href="" /><!-- Add deployment URL -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pubesh Kumar K",
+  "jobTitle": "Aspiring DevOps & Cloud Engineer",
+  "email": "mailto:pubeshpro03@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tenkasi",
+    "addressRegion": "Tamil Nadu",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Einstein College of Engineering"
+  }
+}
+</script>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="wrap">
+    <a href="#home" class="brand" aria-label="Home">
+      pubesh<span class="path-sep">@</span>portfolio<span class="path-sep">:~$</span><span class="cursor" aria-hidden="true"></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="nav-link" data-section="home">home</a>
+      <a href="#about" class="nav-link" data-section="about">about</a>
+      <a href="#skills" class="nav-link" data-section="skills">skills</a>
+      <a href="#experience" class="nav-link" data-section="experience">experience</a>
+      <a href="#projects" class="nav-link" data-section="projects">projects</a>
+      <a href="#certifications" class="nav-link" data-section="certifications">certs</a>
+      <a href="#education" class="nav-link" data-section="education">education</a>
+      <a href="#contact" class="nav-link" data-section="contact">contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme">
+        <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="nav-link" data-section="home">home</a>
+  <a href="#about" class="nav-link" data-section="about">about</a>
+  <a href="#skills" class="nav-link" data-section="skills">skills</a>
+  <a href="#experience" class="nav-link" data-section="experience">experience</a>
+  <a href="#projects" class="nav-link" data-section="projects">projects</a>
+  <a href="#certifications" class="nav-link" data-section="certifications">certs</a>
+  <a href="#education" class="nav-link" data-section="education">education</a>
+  <a href="#contact" class="nav-link" data-section="contact">contact</a>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section id="home" class="wrap hero">
+    <div>
+      <p class="hero-greet"><span class="accent">$</span> whoami</p>
+      <h1 class="hero-name" id="heroName"></h1>
+      <p class="hero-title" id="heroTitle"></p>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="#" id="resumeBtn" class="btn btn-ghost" download>Download resume</a>
+        <a href="#contact" class="btn btn-ghost">Contact me</a>
+      </div>
+      <div class="hero-socials" id="heroSocials"></div>
+    </div>
+    <div class="hero-photo-wrap">
+      <div class="hero-photo" id="heroPhoto"><span>Add profile photo</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ cat about.md</p>
+      <h2 class="section-title">About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-summary" id="aboutSummary"></div>
+      <div class="about-card">
+        <h4>KEY STRENGTHS</h4>
+        <div id="strengthsList"></div>
+        <div class="about-goal">
+          <b>Open to:</b> <span id="interestedIn"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ skills --list</p>
+      <h2 class="section-title">Technical skills</h2>
+      <p class="section-sub">Grouped by domain — from application code to the infrastructure underneath it.</p>
+    </div>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ history</p>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="timeline" id="experienceTimeline"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ ls ./projects</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">A closer look at what I've built end-to-end.</p>
+    </div>
+    <div class="filter-bar" id="filterBar"></div>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ cat certifications.log</p>
+      <h2 class="section-title">Certifications</h2>
+    </div>
+    <div class="cert-grid" id="certGrid"></div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ cat education.log</p>
+      <h2 class="section-title">Education</h2>
+    </div>
+    <div id="eduList"></div>
+  </section>
+
+  <!-- ACHIEVEMENTS (hides itself if empty) -->
+  <section id="achievements" class="wrap section" style="display:none;">
+    <div class="section-head">
+      <p class="eyebrow">$ cat achievements.log</p>
+      <h2 class="section-title">Achievements</h2>
+    </div>
+    <div id="achievementsList"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap section">
+    <div class="section-head">
+      <p class="eyebrow">$ ping contact --recruiter</p>
+      <h2 class="section-title">Let's connect</h2>
+      <p class="section-sub">Open to DevOps, Cloud Engineering, and Software Development opportunities — reach out any time.</p>
+    </div>
+    <div class="contact-grid">
+      <div id="contactInfo"></div>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required minlength="2" />
+          <p class="field-error">Enter your name (at least 2 characters).</p>
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required />
+          <p class="field-error">Enter a valid email address.</p>
+        </div>
+        <div class="form-group">
+          <label for="cf-subject">Subject</label>
+          <input type="text" id="cf-subject" name="subject" required minlength="3" />
+          <p class="field-error">Enter a subject (at least 3 characters).</p>
+        </div>
+        <div class="form-group">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" required minlength="10"></textarea>
+          <p class="field-error">Enter a message (at least 10 characters).</p>
+        </div>
+        <!-- honeypot field for basic spam mitigation -->
+        <div style="position:absolute; left:-9999px;" aria-hidden="true">
+          <label for="cf-hp">Leave blank</label>
+          <input type="text" id="cf-hp" name="hp" tabindex="-1" autocomplete="off" />
+        </div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer wrap">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand" id="footerBrand"></div>
+      <p class="footer-tag" id="footerTag"></p>
+    </div>
+    <div class="footer-links" id="footerLinks"></div>
+  </div>
+  <div class="footer-bottom">
+    <span id="footerCopy"></span>
+    <span>Built with intent, not a template.</span>
+  </div>
+</footer>
+
+<!-- STATUS BAR -->
+<div class="status-bar">
+  <div class="sb-left">
+    <span id="sbSection">~/home</span>
+    <span class="sb-sep">|</span>
+    <span class="sb-hide-mobile" id="sbMode">mode: dark</span>
+  </div>
+  <div class="sb-right">
+    <span class="sb-hide-mobile" id="sbStatus">status: open to work</span>
+    <span class="sb-sep sb-hide-mobile">|</span>
+    <span id="sbClock">--:--</span>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
